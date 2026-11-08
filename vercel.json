@@ -1,15 +1,9 @@
 {
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/maintenance.html",
-      "status": 503,
-      "headers": {
-        "Cache-Control": "no-store, max-age=0",
-        "Retry-After": "3600",
-        "X-Robots-Tag": "noindex, nofollow, noarchive",
-        "Content-Type": "text/html; charset=utf-8"
-      }
-    }
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/project/garantiemax", "destination": "/work/garantiemax", "permanent": true },
+    { "source": "/project/raptive", "destination": "/work/raptive", "permanent": true },
+    { "source": "/about", "destination": "/how-i-work", "permanent": true }
   ]
 }
