@@ -246,7 +246,10 @@ p{margin:0}
 .lang button{border:0;background:none;cursor:pointer;padding:6px 9px;border-radius:999px;font:500 11px/1 var(--mono);letter-spacing:.08em;color:var(--ink-60)}
 .lang button:hover{color:var(--ink)}
 .lang button.is-on{background:var(--ink);color:var(--paper)}
-@media (max-width:767px){.lang{top:14px;right:14px}.lang--flow{position:static;width:fit-content;margin:-10px -6px 14px auto}}
+.lang--flow{left:0;right:0;width:fit-content;margin-inline:auto}
+.lang:not(.lang--flow){position:static;float:right}
+.lang + .back{min-height:31px;vertical-align:top}
+@media (max-width:767px){.lang--flow{position:static;margin:-10px auto 14px}}
 .cs--solo{max-width:860px}
 .cs--solo .cs__body{max-width:none}
 .cs__body{counter-reset:chn}
