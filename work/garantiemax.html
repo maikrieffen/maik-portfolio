@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GARANTIEMAX · Case study coming soon · Maik-Sebastian Rieffenstahl</title>
-<meta name="description" content="The GARANTIEMAX case study by Maik-Sebastian Rieffenstahl is in progress. The short version is on the home page.">
-<meta name="robots" content="noindex">
+<title>GARANTIEMAX case study · Maik-Sebastian Rieffenstahl</title>
+<meta name="description" content="Design lead at GARANTIEMAX since August 2023: a customer app rebuilt around the kitchen, a partner platform, and two design systems with one shared structure.">
+<meta property="og:title" content="GARANTIEMAX: two products, two design systems, one team of two">
+<meta property="og:description" content="How a customer app, a partner platform and two design systems grew out of one design role, August 2023 to today.">
+<meta property="og:type" content="article">
 <link rel="icon" href="../assets/mr-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,28 +15,129 @@
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-<main class="sheet sheet--narrow letter">
+<main class="sheet cs">
   <a class="back" href="../index.html"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 2.5 3.5 6l4 3.5"/></svg> Back to home</a>
 
-  <div class="letter-head">
-    <p class="label">Case study · GARANTIEMAX</p>
-    <p class="label label--accent">Work in progress</p>
+  <header class="cs__head">
+    <div class="letter-head">
+      <p class="label">Case study · GARANTIEMAX</p>
+      <p class="label">August 2023 to present</p>
+    </div>
+    <h1 class="cs__title">Two products, two design systems, one team of two.</h1>
+    <p class="cs__intro">GARANTIEMAX provides warranties and insurance for kitchens and works with kitchen retailers as partners. When I joined, the customer app confused its users, the partner platform was a dated internal tool, and there was no design system or design process. I led the redesign of both products, built the design systems underneath them, set up how design and engineering work together and wrote the documentation around it. Both products are now live on systems that share one structure.</p>
+
+    <dl class="facts">
+      <div><dt>My scope</dt><dd>Design lead for the customer app, the partner platform and the website. I own both design systems, manage one designer and write the specifications developers build from.</dd></div>
+      <div><dt>Team</dt><dd>The designer I manage, a Head of Development and three developers. Product decisions with the CEO, the CTO and the legal owner.</dd></div>
+    </dl>
+  </header>
+
+  <div class="cs__grid">
+    <nav class="cs__nav" aria-label="Chapters">
+      <details class="toc" open>
+        <summary><span class="label">Contents</span></summary>
+        <ol>
+          <li><a href="#evolution">From no system to a documented one</a></li>
+          <li><a href="#kitchen-app">A kitchen app, not an insurance app</a></li>
+          <li><a href="#platform">A platform with its own logic</a></li>
+          <li><a href="#two-systems">One structure for two systems</a></li>
+          <li><a href="#documentation">Documentation people open</a></li>
+          <li><a href="#decisions">The method fits the job</a></li>
+          <li><a href="#ai">AI in the workflow</a></li>
+        </ol>
+      </details>
+    </nav>
+
+    <div class="cs__body" data-fold>
+
+      <section class="ch" id="evolution">
+        <p class="label">01 · Three years in short</p>
+        <h2>From no system to a documented one.</h2>
+        <p>I did not build all of this at once. Each step answered the most urgent problem of its time, and each later step improved what the earlier one had to leave out.</p>
+        <table class="mtab">
+          <thead><tr><th>When</th><th>What I put in place</th></tr></thead>
+          <tbody>
+            <tr><td>2023</td><td>I join as the only designer. Two products, no design system, no shared files, no handoff process.</td></tr>
+            <tr><td>2024</td><td>A design board for tickets and a design hub for documentation, so design work has a plan and a home.</td></tr>
+            <tr><td>2025</td><td>The app’s design system, built by hand. Locked main files with a branch, a review and a checklist for every change. The redesigned app goes live in October.</td></tr>
+            <tr><td>Early 2026</td><td>The redesigned platform and its own design system, including the structure the app had to defer.</td></tr>
+            <tr><td>Summer 2026</td><td>Both systems compared item by item and given one shared structure. Review and handoff checks published as tools for the team.</td></tr>
+            <tr><td>Autumn 2026</td><td>The platform launches publicly. A new brand colour that passes the accessibility standard. An interactive design guide replaces the PDF guides.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="ch" id="kitchen-app">
+        <p class="label">02 · Customer app</p>
+        <h2>A kitchen app, not an insurance app.</h2>
+        <p>The old app asked customers to “activate” their kitchen. They did not understand the step, and it contradicted the insurance itself: coverage starts once the customer is notified, so there is nothing to activate. With the legal owner I wrote copy rules so no screen suggests otherwise.</p>
+        <p>Before designing screens, I broke the project down. With direction from the CTO, I mapped every user flow and interaction, decided what belonged in the MVP and what could follow, and wrote the plan and all the tickets. The concept is built around what customers recognise: each kitchen is a card on the dashboard, and reporting a claim is a guided flow. It also leaves room for products beyond kitchens, such as furniture.</p>
+        <p>The app was the most urgent product, so it got the first design system, built by hand under the MVP deadline. To make the date, I shipped a component set developers could build from and left two things for later: components in several sizes, and cards built from one frame with interchangeable content. I wrote both down as known gaps. Both are being closed now that the two systems share one structure.</p>
+        <figure class="shot"><img src="../assets/app-mockups.webp" alt="Three phones showing the GARANTIEMAX customer app: a claims list with status, a policy for a kitchen with its insurance data, and the details of a reported dishwasher claim with photos" loading="lazy" width="1536" height="1024"><figcaption>The customer app today: claims, a kitchen’s policy and a claim in detail. Sample data.</figcaption></figure>
+      </section>
+
+      <section class="ch" id="platform">
+        <p class="label">03 · Partner platform</p>
+        <h2>A platform with its own logic.</h2>
+        <p>Before the redesign we asked the people who use it every day. The customer support team showed us how they work and what they miss, and partners gave us their feedback. That shaped the new platform: a CRM with seven sections on one pattern, a filtered list, a detail view, clear actions, each in a version for internal admins and one for partners.</p>
+        <p>Its design system came a year after the app’s and included the structure the app had deferred. The look differs on purpose: denser, darker, tables instead of cards. The new platform launched publicly at a trade fair in September 2026. That launch was scoped too: the dashboard and the customer section follow in the next version.</p>
+        <figure class="shot stack">
+          <div class="stack__in">
+            <img src="../assets/platform-claim.webp" alt="The claim form in the partner platform, in German: step one selects the contract, step two asks for the damaged item, serial number, date of damage and bank details" loading="lazy" width="1564" height="1024">
+            <img src="../assets/platform-contract-detail.webp" alt="A contract detail view in the partner platform with status and partner in the header, an overview of product and pricing, and the customer information block enlarged" loading="lazy" width="1693" height="1024">
+            <img src="../assets/platform-contracts.webp" alt="The partner platform’s contract list: a dark sidebar with the Contracts section highlighted, filters for active and inactive contracts, and one contract row enlarged to show policy number, product and activation date" loading="lazy" width="1727" height="1024">
+          </div>
+          <figcaption>One pattern in every section: a filtered list, a detail view, a clear action. Here: the contract list, a contract in detail and the claim form. Sample data.</figcaption>
+        </figure>
+      </section>
+
+      <section class="ch" id="two-systems">
+        <p class="label">04 · Alignment</p>
+        <h2>One structure for two systems.</h2>
+        <p>The two systems, built a year apart, were organised differently. I compared them item by item and set one rule: the platform’s structure is the reference, and each product keeps its own look. Both files now use the same names for colours, type sizes and component options, with different values behind them.</p>
+        <p>I wrote the alignment plan with exact component lists and handed it to the designer I manage. A change to a shared component always ships as two linked tickets, one per system. The test came in October 2026, when a new brand colour had to go into both systems: one change, applied in one pass.</p>
+      </section>
+
+      <section class="ch" id="documentation">
+        <p class="label">05 · Documentation</p>
+        <h2>Documentation people open.</h2>
+        <p>Each product has one handoff file that developers build from. The main files are locked: every ticket gets its own branch, a review and a merge checklist before it lands.</p>
+        <p>In autumn 2026 I replaced the PDF brand guides from 2024 and 2025 with an interactive design guide: brand, print and digital products in one document. It has 15 chapters, switches between German and English, prints to PDF, and carries a change log and named owners for design, print and brand sign-off. It went through two feedback rounds on its first day. Its chapter on digital products puts the difference in one line: the website persuades, the app guides, the platform works.</p>
+        <figure class="shot"><img src="../assets/design-guide.webp" alt="The GARANTIEMAX design guide open at the chapter on digital surfaces, with a contents list of 15 chapters on the left and a table comparing website, customer app and platform by audience, type, colour, controls and pattern" loading="lazy" width="1440" height="1000"><figcaption>The design guide, chapter 11: one brand, three products, compared side by side.</figcaption></figure>
+        <p>The design system also exists as a reference for Claude, taken from the shared frontend code: colours, type, spacing and the core components with previews. Figma stays the source for design. This copy means an AI-built prototype starts from our real values instead of guesses.</p>
+      </section>
+
+      <section class="ch" id="decisions">
+        <p class="label">06 · Ways of working</p>
+        <h2>The method fits the job.</h2>
+        <p>It depends on who it is for and how urgent it is. Customer-facing work takes more time: it is scoped, researched and signed off by the CEO and the other decision owners. Internal tools move fast.</p>
+        <p>Our colleague in finance needed a clearer overview of invoices in the platform’s admin view. I gave Claude access to our code repository and had it rebuild the existing platform as a working prototype. We work only on the invoice section, revise it in short rounds, and it moves into Figma for the final, pixel-perfect design once it is approved.</p>
+        <p>The brand colour went the same way. When white text on our teal failed the accessibility standard, I built a prototype of the website, app and platform with three options to switch between. One meeting later we had a darker teal for screens only, with logo and print untouched.</p>
+        <figure class="shot"><img src="../assets/colour-decision.webp" alt="First step of the colour decision prototype, in German: the problem stated in one headline, with the website, customer app and platform buttons rebuilt side by side and marked as not readable enough" loading="lazy" width="1440" height="1000"><figcaption>The colour decision as a prototype instead of a slide deck: problem, solution, live rebuilds, options, next steps.</figcaption></figure>
+        <p>I wrote these habits down as a playbook for the team: six kinds of interactive prototype, from a first concept to a decision presentation, each with a real example. Its main rule: after approval the work goes into Figma with real components, then into a ticket. The prototype is a reference, never the specification.</p>
+      </section>
+
+      <section class="ch" id="ai">
+        <p class="label">07 · AI in the workflow</p>
+        <h2>Repeated work became shared tools.</h2>
+        <p>Since mid 2026, a review tool checks screens against each product’s own rules. I confirm every finding in the live file before it counts, because generated reviews have reported problems that were not there. A ticket assistant drafts developer tickets in our structure and checks for duplicates, and nothing is created until I approve it.</p>
+        <p>The output went up. In 2024, working alone, I created or was assigned about 10 design and developer tickets a month. From January to November 2026 it was about 18 a month, across two products and two design systems at once. Part of that is a second designer and part is the tooling. I count tickets, not hours, so I do not claim time saved.</p>
+        <p>What I would do earlier next time: write the documentation alongside the work. Most of it was written in 2026, after the products had shipped.</p>
+        <p class="note">Now: the next version of the customer app and a furniture product designed for a 2027 build.</p>
+      </section>
+
+    </div>
   </div>
 
-  <h1>GARANTIEMAX: the full case study is coming soon.</h1>
-
-  <p>I am writing this one up properly: the customer app, the partner platform, the website and the two design systems behind them, with the decisions, the constraints and what came out of it. The short version is on the home page.</p>
-
-  <p>Reading this for a project and want the story now? Email me and I will walk you through it in a call. The company: <a href="https://www.garantiemax.de/" target="_blank" rel="noopener" style="color:var(--accent)">garantiemax.de</a>.</p>
-
   <footer class="foot">
+    <p class="lede">Tell me what is not working. Send me a message and I’ll tell you where I would start.</p>
     <div class="actions">
       <button class="btn btn--primary" type="button" data-copy-email><span class="t">Copy email</span></button>
       <a class="btn btn--ghost" href="https://www.linkedin.com/in/maik-sebastian-rieffenstahl/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn--ghost" href="../index.html">Back to home</a>
     </div>
     <div class="fine">
-      <p class="label">Updated September 2026 · Barcelona</p>
+      <p class="label">Updated November 2026 · Barcelona</p>
       <p class="copy">© <span data-year>2026</span> Maik-Sebastian Rieffenstahl</p>
     </div>
   </footer>
