@@ -6,7 +6,7 @@
     var original = label.textContent;
     btn.addEventListener("click", function () {
       var done = function () {
-        label.textContent = "Copied";
+        label.textContent = window.__t ? __t("Copied") : "Copied";
         setTimeout(function () { label.textContent = original; }, 2000);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -259,7 +259,7 @@
         a.className = "art__link";
         a.innerHTML = btn.innerHTML;
         btn.parentNode.replaceChild(a, btn);
-        a.nextElementSibling.textContent = "Figma, view only";
+        a.nextElementSibling.textContent = window.__t ? __t("Figma, view only") : "Figma, view only";
         if (btn === pending) window.open(urls[i], "_blank", "noopener");
       });
     }
